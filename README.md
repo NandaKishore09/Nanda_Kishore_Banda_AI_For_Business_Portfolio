@@ -27,4 +27,4 @@ I used generative AI (Anthropic's Claude) as a study and coding assistant throug
 - Project 7 Chapter 16: Natural Language Processing<br>
 <br>
 ## Link to the Project Notebooks:<br>
-[Link to Project on Google](PASTE_YOUR_DRIVE_FOLDER_LINK_HERE)<br>
+https://drive.google.com/drive/folders/1h0jSgLTW2u7-dA3LvmN5QYusbMAXjNJ5?usp=sharing<br>
