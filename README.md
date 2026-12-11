@@ -4,7 +4,8 @@
 ## Reflection<br>
 **What I learned across all modules:** This course took me through the full machine learning workflow, from framing a problem and preparing data to training, tuning and evaluating models. I worked with regression on California housing data, classification, support vector machines, decision trees and ensembles, dimensionality reduction, artificial neural networks in Keras, and natural language processing for SMS spam detection. The biggest lesson was that a model that looks perfect on the training data can be badly overfit. My decision tree scored zero training error but much worse under cross-validation, and that is why validation discipline matters more than any single score.<br>
 <br>
-**Skills I developed:**<br>
+**Skills I developed:**
+<br>
 - Data preprocessing: cleaning, scaling, encoding, train/test splitting, and text tokenization, stop-word removal and lemmatization<br>
 - Model tuning: cross-validation, GridSearchCV and RandomizedSearchCV for hyperparameter search<br>
 - Model evaluation: RMSE, accuracy, precision/recall/F1, confusion matrices and error analysis<br>
